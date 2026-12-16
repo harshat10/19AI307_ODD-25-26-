@@ -23,8 +23,8 @@ To write a Java program to reverse an array by displaying its elements in revers
  ```
 /*
 Program to implement a Array concept using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 import java.util.Scanner;
 public class ReverseArray {
     public static void main(String[] args) {
