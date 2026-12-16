@@ -31,8 +31,8 @@ To write a Java program to create a class named BankAccount with private instanc
  ```
 /*
 Program to implement a Access Specifiers using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 
 import java.util.Scanner;
 class BankAccount {
