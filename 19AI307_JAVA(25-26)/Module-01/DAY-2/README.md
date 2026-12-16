@@ -37,8 +37,8 @@ To write a Java program to determine the type of triangle based on the lengths o
  ```java
 /*
 Program to implement a conditional statement using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 import java.util.Scanner;
 public class Main{
     public static void main(String[] args){
