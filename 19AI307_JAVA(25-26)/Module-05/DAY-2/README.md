@@ -28,8 +28,8 @@ To write a Java program to read multiple strings from the user, store them in me
  ```
 /*
 Program to implement a Serialization and Deserialization using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 
 import java.io.*;
 import java.util.Scanner;
