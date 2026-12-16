@@ -26,8 +26,8 @@ To write a Java program to calculate the power of a given number using the Math.
  ```java
 /*
 Program to implement a Strings and Math Function using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 
 import java.util.Scanner;
 public class PowerCalc {
