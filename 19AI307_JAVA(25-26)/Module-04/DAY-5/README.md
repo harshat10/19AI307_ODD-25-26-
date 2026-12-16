@@ -29,8 +29,8 @@ To implement the Mediator Design Pattern in Java using a ChatRoom class as a med
  ```
 /*
 Program to implement a Behaviour Pattern using Java
-Developed by: Chiiradeep R
-RegisterNumber: 212224240028
+Developed by: Harshat G
+RegisterNumber: 212224040106
 
 import java.util.*;
 class ChatRoom {
